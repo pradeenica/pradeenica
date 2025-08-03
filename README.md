@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi this is ps
 
 <!--
 **pradeenica/pradeenica** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
